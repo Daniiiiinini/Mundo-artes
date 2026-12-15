@@ -1,0 +1,3 @@
+Tour: Mangata
+Sube aqui foto1.jpg, foto2.jpg, video3.mp4 ... (el numero es el orden; foto1 = portada).
+Si subes algo aqui, la pagina muestra SOLO tus fotos y videos de este tour.
